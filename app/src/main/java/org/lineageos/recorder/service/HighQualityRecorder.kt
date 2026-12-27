@@ -119,8 +119,8 @@ class HighQualityRecorder : SoundRecording {
     companion object {
         private const val TAG = "HighQualityRecorder"
 
-        private const val SAMPLING_RATE = 44100
-        private const val CHANNEL_IN = AudioFormat.CHANNEL_IN_STEREO
+        private const val SAMPLING_RATE = 48000
+        private const val CHANNEL_IN = AudioFormat.CHANNEL_IN_MONO
         private const val FORMAT = AudioFormat.ENCODING_PCM_16BIT
         private val BUFFER_SIZE = AudioRecord.getMinBufferSize(
             SAMPLING_RATE,
